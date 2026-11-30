@@ -7,14 +7,14 @@
   "juya_failures": 0,
   "juya_degraded_alerted_on": null,
   "aihot_pushed_date": "2026-11-29",
-  "aihot_failures": 1,
+  "aihot_failures": 2,
   "last_aihot_entry_date": "2026-11-29",
   "aihot_dead_alerted_on": null,
   "builders_pushed_date": "2026-11-29",
   "builders_failures": 0,
   "last_builders_entry_date": "2026-11-29",
   "builders_dead_alerted_on": null,
-  "last_run_at": "2026-11-30T12:30:48.132192+08:00",
+  "last_run_at": "2026-11-30T13:01:04.252894+08:00",
   "last_run_status": "partial",
   "last_run_error": "aihot"
 }
